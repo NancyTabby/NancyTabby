@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi all, I'm NancyTabby
 
-<!--
-**NancyTabby/NancyTabby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer who is into robotics
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a machine learning engineer. First, solve the problem. Then write the code. Based in Berkeley United States.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Into cooking and blogging. Weekends are for side projects and long walks.
+
+**What are you working on right now?**
+Exploring APIs; Around Berkeley United States; Building a bot for personal use.
+
+_Always happy to talk shop._
